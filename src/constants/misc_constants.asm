@@ -19,6 +19,10 @@ DEF GS_VERSION EQU 0
 ELIF DEF(_SILVER)
 DEF GS_VERSION EQU 1
 ENDC
+; CHS: localization version number, shown on the options menu's CANCEL line
+; (src/xlsx/data.xlsx: engine/menus/options_menu.asm, "{CHS_VERSION}")
+DEF CHS_VERSION EQUS "160" ;v160
+
 ; Pokémon Pikachu 2, a step counter / virtual pet device (used by Mystery Gift)
 DEF POKEMON_PIKACHU_2_VERSION EQU 3
 DEF RESERVED_GAME_VERSION EQU 4

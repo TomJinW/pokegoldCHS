@@ -500,7 +500,7 @@ PlaceLargeNonFaintStatus:
 
 LargeSlpString: db_w "睡眠@" ; "SLP@"
 LargePsnString: db_w "中毒@" ; "PSN@"
-LargeBrnString: db_w "烧伤@" ; "BRN@"
+LargeBrnString: db_w "灼伤@" ; "BRN@"
 LargeFrzString: db_w "冰冻@" ; "FRZ@"
 LargeParString: db_w "麻痹@" ; "PAR@"
 

@@ -489,9 +489,13 @@ _PushWindow::
 .not_bit_7
 	pop hl ; last-pushed register was de
 	push hl
-	ld a, [hld]
-	ld l, [hl]
-	ld h, a
+	; FIXED: reset bit 0 of the window's copy of the menu flags at [hl]. The
+	; original used the first two header bytes (flags, top) as the address,
+	; so the write landed in the MBC registers: with the window stack in SRAM
+	; (DMG) it could disable SRAM or select another bank and lose the pointer.
+	; ld a, [hld]
+	; ld l, [hl]
+	; ld h, a
 	res 0, [hl]
 
 .done

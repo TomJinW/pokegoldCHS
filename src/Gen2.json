@@ -481,7 +481,7 @@
     },
     {
         "Sentence": {
-            "text": "line 不善待它，它会闹别扭的。\n",
+            "text": "text 唔！宝可梦不太喜欢你！\nline 不善待它，它会闹别扭的。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "HappinessText1\nstd_text.asm"
