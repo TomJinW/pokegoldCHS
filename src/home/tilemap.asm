@@ -228,10 +228,10 @@ GetShortHPPal::
 ; Get palette for hp bar pixel length e in d.
 	ld d, HP_GREEN
 	ld a, e
-	cp (HP_BAR_SHORT_LENGTH_PX * 50 / 100) ; 24?
+	cp (HP_BAR_SHORT_LENGTH_PX * 50 / 100) ; 16 (1/2, same as GetHPPal)
 	ret nc
 	inc d ; HP_YELLOW
-	cp (HP_BAR_SHORT_LENGTH_PX * 32 / 100) ; 10?
+	cp (HP_BAR_SHORT_LENGTH_PX * 21 / 100) ; 6 (about 1/5, same as GetHPPal)
 	ret nc
 	inc d ; HP_RED
 	ret	
