@@ -2770,7 +2770,8 @@ Pokedex_LoadUnownFrontpicTiles:
 _NewPokedexEntry:
 	xor a
 	ldh [hBGMapMode], a
-	farcall DrawDexEntryScreenRightEdge
+	ld e, $3c ; CHS: the English rounded end of the bottom row
+	farcall DrawDexEntryScreenRightEdgeWithCorner
 	call Pokedex_ResetBGMapMode
 	call DisableLCD
 	call LoadStandardFont
@@ -2781,12 +2782,13 @@ _NewPokedexEntry:
 	ld [wCurPartySpecies], a
 	call Pokedex_DrawDexEntryScreenBG
 	call Pokedex_DrawFootprint
-	; hlcoord 1, 17
-	; ld [hl], $3b
-	; inc hl
-	; ld bc, 19
-	; ld a, " "
-	; ld a, $32
+	; CHS: the English bottom row (its arguments had been commented out,
+	; leaving ByteFill with whatever hl, bc and a held)
+	hlcoord 0, 17
+	ld [hl], $3b
+	inc hl
+	ld bc, 19
+	ld a, CHARVAL(" ")
 	call ByteFill
 	farcall DisplayDexEntry
 	call EnableLCD

@@ -125,6 +125,10 @@ DrawPokedexSearchResultsWindow:
 ; 	next "D!@"
 
 DrawDexEntryScreenRightEdge:
+	ld e, $32 ; CHS: the bar of the Pokédex screens
+DrawDexEntryScreenRightEdgeWithCorner:
+; CHS: e = the tile at the bottom right ($3c, the English rounded end, for a
+; new entry)
 	ldh a, [hBGMapAddress]
 	ld l, a
 	ldh a, [hBGMapAddress + 1]
@@ -143,7 +147,7 @@ DrawDexEntryScreenRightEdge:
 	call Pokedex_FillColumn2
 	ld [hl], $68
 	hlcoord 19, 17
-	ld [hl], $32 ;ld [hl], $3c
+	ld [hl], e
 	xor a
 	ld b, SCREEN_HEIGHT
 	hlcoord 19, 0, wAttrmap
