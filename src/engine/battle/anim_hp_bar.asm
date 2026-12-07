@@ -40,11 +40,22 @@ _AnimateHPBar:
 	ret
 
 .IsMaximumMoreThan48Pixels:
+; CHS: for the party menu's 32-pixel bar, step by HP from 32 max HP on (with
+; fewer pixels than HP, a step by pixel would skip HP values)
 	ld a, [wCurHPAnimMaxHP + 1]
 	and a
 	jr nz, .player
+	ld a, [wWhichHPBar]
+	cp $2
 	ld a, [wCurHPAnimMaxHP]
+	jr z, .party_menu
 	cp HP_BAR_LENGTH_PX
+	jr nc, .player
+	and a
+	ret
+
+.party_menu
+	cp HP_BAR_SHORT_LENGTH_PX
 	jr nc, .player
 	and a
 	ret
@@ -386,23 +397,10 @@ ShortHPBar_CalcPixelFrame:
 
 	ld b, 0
 .loop
-; BUG: HP bar animation off-by-one error for low HP (see docs/bugs_and_glitches.md)
-	ld a, l
-	sub HP_BAR_LENGTH_PX
-	ld l, a
-	ld a, h
-	sbc $0
-	ld h, a
-	jr z, .done ; FIXED
-	jr c, .done
+; CHS: the least HP drawn this long, ceil(pixels * max HP / HP_BAR_LENGTH_PX), as
+; ComputeHPBarPixels floors (the pokecrystal "jr z" fix stopped as soon as the
+; product fell below 256 and gave wrong HP)
 	inc b
-	jr .loop
-
-.done
-	push bc
-	ld bc, $80
-	add hl, bc
-	pop bc
 	ld a, l
 	sub HP_BAR_LENGTH_PX
 	ld l, a
@@ -410,7 +408,8 @@ ShortHPBar_CalcPixelFrame:
 	sbc $0
 	ld h, a
 	jr c, .no_carry
-	inc b
+	or l
+	jr nz, .loop
 .no_carry
 	ld a, [wCurHPAnimLowHP]
 	cp b
@@ -447,22 +446,10 @@ ShortShortHPBar_CalcPixelFrame: ; d839
 
 	ld b, 0
 .loop
-	ld a, l
-	sub HP_BAR_SHORT_LENGTH_PX
-	ld l, a
-	ld a, h
-	sbc $0
-	ld h, a
-	jr z, .done
-	jr c, .done
+; CHS: the least HP drawn this long, ceil(pixels * max HP / HP_BAR_SHORT_LENGTH_PX), as
+; ComputeHPBarPixels floors (the pokecrystal "jr z" fix stopped as soon as the
+; product fell below 256 and gave wrong HP)
 	inc b
-	jr .loop
-
-.done
-	push bc
-	ld bc, $80
-	add hl, bc
-	pop bc
 	ld a, l
 	sub HP_BAR_SHORT_LENGTH_PX
 	ld l, a
@@ -470,7 +457,8 @@ ShortShortHPBar_CalcPixelFrame: ; d839
 	sbc $0
 	ld h, a
 	jr c, .no_carry
-	inc b
+	or l
+	jr nz, .loop
 .no_carry
 	ld a, [wCurHPAnimLowHP]
 	cp b
