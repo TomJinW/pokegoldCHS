@@ -434,6 +434,8 @@ SavePlayerData:
 	ld de, sPlayerData
 	ld bc, wPlayerDataEnd - wPlayerData
 	call CopyBytes
+	ld de, sPlayerData + (wMap2Object - wPlayerData) + MAPOBJECT_SCRIPT_POINTER ; CHS
+	farcall WriteUSObjectScripts
 	ld hl, wCurMapData
 	ld de, sCurMapData
 	ld bc, wCurMapDataEnd - wCurMapData
@@ -507,6 +509,8 @@ SaveBackupPlayerData:
 	ld de, sBackupPlayerData2
 	ld bc, wPlayerData2End - wPlayerData2
 	call CopyBytes
+	ld de, sBackupPlayerData2 + (wMap2Object - wPlayerData2) + MAPOBJECT_SCRIPT_POINTER ; CHS
+	farcall WriteUSObjectScripts
 	ld a, BANK(sBackupCurMapData)
 	call OpenSRAM
 	ld hl, wCurMapData

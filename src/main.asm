@@ -557,6 +557,9 @@ INCBIN "dfs/ChineseFonts_2E_L.bin"
 DFS_C_2E_H::
 INCBIN "dfs/ChineseFonts_2E_H.bin"
 
+INCLUDE "engine/overworld/refresh_object_scripts.asm"
+INCLUDE "engine/overworld/us_object_scripts.asm"
+
 SECTION "Stadium 2 Checksums", ROMX[$7DF8], BANK[$7F]
 
 ; The end of the ROM is taken up by checksums of the content, apparently used
