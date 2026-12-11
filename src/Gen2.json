@@ -5161,7 +5161,7 @@
     },
     {
         "Sentence": {
-            "text": "text 已将@\ntext_ram wStringBuffer1\nline 传送正辉那里！\n",
+            "text": "text 已将@\ntext_ram wStringBuffer1\nline 传送到正辉那里！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "_WasSentToBillsPCText\ncommon_2.asm"
@@ -7457,7 +7457,7 @@
     },
     {
         "Sentence": {
-            "text": "text 据说传说的宝可梦\nline 会在这里降临，\ncont 而我一直在追寻它的秘密。\npara 西侧的塔烧毁之后，\nline 曾经待在这里的宝可梦\ncont 一直在天空中盘旋。\npara 按我的推测，\nline 只要带着来自空中那只\ncont 宝可梦的某种物品\ncont 应该就能把它被吸引过来！\npara 如果没猜错，那个物品……\npara 就是虹色之羽！\npara 但是要去哪里\nline 才能找到这种东西呢？\n",
+            "text": "text 据说传说的宝可梦\nline 会在这里降临，\ncont 而我一直在追寻它的秘密。\npara 西侧的塔烧毁之后，\nline 曾经待在这里的宝可梦\ncont 一直在天空中盘旋。\npara 按我的推测，\nline 只要带着来自空中那只\ncont 宝可梦的某种物品\ncont 应该就能把它吸引过来！\npara 如果没猜错，那个物品……\npara 就是虹色之羽！\npara 但是要去哪里\nline 才能找到这种东西呢？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "TinTowerSageText\nTinTower1F.asm"
@@ -8033,7 +8033,7 @@
     },
     {
         "Sentence": {
-            "text": "text 您的行李已经满了。\nline 等您整理行好李之后，\ncont 请尽快回来领奖。\n",
+            "text": "text 您的行李已经满了。\nline 等您整理好行李之后，\ncont 请尽快回来领奖。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower1FLuckyNumberManNoRoomForYourPrizeText\nRadioTower1F.asm"
@@ -8553,7 +8553,7 @@
     },
     {
         "Sentence": {
-            "text": "text 胡桃；为什么……\nline 会变成这样啊……？\npara 小喵喵，救救我——！\n",
+            "text": "text 胡桃：为什么……\nline 会变成这样啊……？\npara 小喵喵，救救我——！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower4FDJMaryText\nRadioTower4F.asm"
@@ -8969,7 +8969,7 @@
     },
     {
         "Sentence": {
-            "text": "text 该宝可梦弯曲着十只脚\nline 飘荡在在古代的大海中\n",
+            "text": "text 该宝可梦弯曲着十只脚\nline 飘荡在古代的大海中\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RuinsOfAlphOmanyteChamberDescriptionText\nRuinsOfAlphOmanyteChamber.asm"
@@ -9577,7 +9577,7 @@
     },
     {
         "Sentence": {
-            "text": "text 我一直在这里\nline 想看到呆呆兽\ncont 进化的那个瞬间。\npara 根据观察，我发现：\nline 携带王者之证的呆呆兽\ncont 不知为什么，\ncont 特别容易大舌贝咬上。\npara 对了，我也分给你\nline 一个王者之证吧！\n",
+            "text": "text 我一直在这里\nline 想看到呆呆兽\ncont 进化的那个瞬间。\npara 根据观察，我发现：\nline 携带王者之证的呆呆兽\ncont 不知为什么，\ncont 特别容易被大舌贝咬上。\npara 对了，我也分给你\nline 一个王者之证吧！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "SlowpokeWellB2FGymGuideText\nSlowpokeWellB2F.asm"
@@ -10113,7 +10113,7 @@
     },
     {
         "Sentence": {
-            "text": "text 居然还有同伴！\nline 真是让人讨厌呢。\npara 现在由我暂替坂木老大。\nline 你就好好体会一下\npara 杵逆火箭队\nline 会有什么下场吧！\n",
+            "text": "text 居然还有同伴！\nline 真是让人讨厌呢。\npara 现在由我暂替坂木老大。\nline 你就好好体会一下\npara 违抗火箭队\nline 会有什么下场吧！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RocketBaseBossDontMeddleText\nTeamRocketBaseB2F.asm"
@@ -11009,7 +11009,7 @@
     },
     {
         "Sentence": {
-            "text": "text 居然敢对反抗火箭队，\nline 真是不知天高地厚啊……\n",
+            "text": "text 居然敢反抗火箭队，\nline 真是不知天高地厚啊……\n",
             "note": "",
             "state": "Unmarked",
             "tag": "GruntM13AfterBattleText\nGoldenrodUndergroundSwitchRoomEntrances.asm"
@@ -11153,7 +11153,7 @@
     },
     {
         "Sentence": {
-            "text": "text 框当！！\n",
+            "text": "text 哐当！！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "GruntM14BeatenText\nGoldenrodUndergroundWarehouse.asm"
@@ -11329,7 +11329,7 @@
     },
     {
         "Sentence": {
-            "text": "text 小椿:明白了！\nline 我认可你的实力。\npara 请收下这枚徽章吧。\n",
+            "text": "text 小椿：明白了！\nline 我认可你的实力。\npara 请收下这枚徽章吧。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "ClairText_GiveDragonbreathDragonDen\nDragonsDenB1F.asm"
@@ -11689,7 +11689,7 @@
     },
     {
         "Sentence": {
-            "text": "text 之前钓上来的宝可梦\nline 身上携带者道具哦。\npara 好像叫神秘水滴什么的。\nline 我只要钓宝可梦就够了，\ncont 你要的话就给你吧。\n",
+            "text": "text 之前钓上来的宝可梦\nline 身上携带着道具哦。\npara 好像叫神秘水滴什么的。\nline 我只要钓宝可梦就够了，\ncont 你要的话就给你吧。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "MysticWaterGuyTextBefore\nCherrygroveCity.asm"
@@ -12393,7 +12393,7 @@
     },
     {
         "Sentence": {
-            "text": "text 曾今的这座塔……\nline 其实比现在高得多，\ncont 可是被一场大火烧毁了。\n",
+            "text": "text 曾经的这座塔……\nline 其实比现在高得多，\ncont 可是被一场大火烧毁了。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "EcruteakCityLass2Text\nEcruteakCity.asm"
@@ -12793,7 +12793,7 @@
     },
     {
         "Sentence": {
-            "text": "text 星祺三：今天好像\nline 不是星琪三呢！\ncont 好可惜啊！\n",
+            "text": "text 星祺三：今天好像\nline 不是星期三呢！\ncont 好可惜啊！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "WesleyNotWednesdayText\nLakeOfRage.asm"
@@ -13705,7 +13705,7 @@
     },
     {
         "Sentence": {
-            "text": "text 我拿走那只宝梦后，\nline 你拿什么出战呢！\n",
+            "text": "text 我拿走那只宝可梦后，\nline 你拿什么出战呢！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Text_Route31CantTakeLastMon\nRoute31.asm"
@@ -13753,7 +13753,7 @@
     },
     {
         "Sentence": {
-            "text": "text 去过喇叭芽之塔吗？\nline 去了桔梗市，\ncont 就要去喇叭牙之塔修行！\npara 这是训练家的常识呀！\nline 赶紧过去吧！\n",
+            "text": "text 去过喇叭芽之塔吗？\nline 去了桔梗市，\ncont 就要去喇叭芽之塔修行！\npara 这是训练家的常识呀！\nline 赶紧过去吧！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Route32CooltrainerMText_UnusedSproutTower\nRoute32.asm"
@@ -13873,7 +13873,7 @@
     },
     {
         "Sentence": {
-            "text": "text 怎么旁边那个垂钓者\nline 就能调上好宝可梦？\n",
+            "text": "text 怎么旁边那个垂钓者\nline 就能钓上好宝可梦？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Route32UnusedFisher1AfterText\nRoute32.asm"
@@ -14233,7 +14233,7 @@
     },
     {
         "Sentence": {
-            "text": "text 嗯——该怎么办呢？\nline 要不要寄存放到育屋呢？\n",
+            "text": "text 嗯——该怎么办呢？\nline 要不要寄放到培育屋呢？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "CamperTodd1AfterText\nRoute34.asm"
@@ -14569,7 +14569,7 @@
     },
     {
         "Sentence": {
-            "text": "text 看！\nline 这华丽的丢投球姿势！\n",
+            "text": "text 看！\nline 这华丽的投球姿势！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "JugglerIrwin1SeenText\nRoute35.asm"
@@ -14881,7 +14881,7 @@
     },
     {
         "Sentence": {
-            "text": "text 茉奈和加奈:呜，\nline 哥哥好坏呀。\n",
+            "text": "text 茉奈和佳奈：呜，\nline 哥哥好坏呀。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "TwinsAnnandanne1BeatenText\nRoute37.asm"
@@ -14905,7 +14905,7 @@
     },
     {
         "Sentence": {
-            "text": "text 茉奈和加奈:呜，\nline 哥哥好坏呀。\n",
+            "text": "text 茉奈和佳奈：呜，\nline 哥哥好坏呀。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "TwinsAnnandanne2BeatenText\nRoute37.asm"
@@ -15377,7 +15377,7 @@
     },
     {
         "Sentence": {
-            "text": "text 星琪一：这个道具可以\nline 提升飞行属性的攻击力，\npara 让你的鸟宝可梦携带它\nline 真是在合适不过了！\n",
+            "text": "text 星琪一：这个道具可以\nline 提升飞行属性的攻击力，\npara 让你的鸟宝可梦携带它\nline 真是再合适不过了！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "MonicaGaveGiftText\nRoute40.asm"
@@ -15713,7 +15713,7 @@
     },
     {
         "Sentence": {
-            "text": "text 咦，在收集宝可梦图鉴吗？\nline 那你一定见过很多\ncont 珍惜的宝可梦吧？\npara 喂，把图鉴借我看看嘛？\n",
+            "text": "text 咦，在收集宝可梦图鉴吗？\nline 那你一定见过很多\ncont 珍稀的宝可梦吧？\npara 喂，把图鉴借我看看嘛？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "PokemaniacShaneAfterBattleText\nRoute42.asm"
@@ -16177,7 +16177,7 @@
     },
     {
         "Sentence": {
-            "text": "text 人为什么要爬山？\nline ……因为山就在那里。\npara 人为什么要培育宝可梦？\nline 然是因为宝可梦就在那里！\n",
+            "text": "text 人为什么要爬山？\nline ……因为山就在那里。\npara 人为什么要培育宝可梦？\nline 当然因为宝可梦就在那里！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "HikerTimothySeenText\nRoute45.asm"
@@ -17321,7 +17321,7 @@
     },
     {
         "Sentence": {
-            "text": "text 嘿嘿嘿！\nline 这个道馆好的很哇！\ncont 道馆里头美女多哇！\n",
+            "text": "text 嘿嘿嘿！\nline 这个道馆好得很哇！\ncont 道馆里头美女多哇！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "CeladonCityGramps2Text\nCeladonCity.asm"
@@ -20057,7 +20057,7 @@
     },
     {
         "Sentence": {
-            "text": "text 您的宝可梦好很不错呀，\nline 能让奴家好好瞧瞧吗？\n",
+            "text": "text 您的宝可梦很不错呀，\nline 能让奴家好好瞧瞧吗？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "KimonoGirlNaokoSeenText\nDanceTheater.asm"
@@ -20625,7 +20625,7 @@
     },
     {
         "Sentence": {
-            "text": "text 嗨～！\nline 未来的冠军！\npara 你终于来到这里了。\nline 只差一点了！\ncont 我会为你提供帮助的！\npara 小椿用宝可梦是\nline 传说中的生物——\ncont 神圣的龙宝可梦！\npara 太慢太柔弱的攻击\nline 是无法伤到它们的！\npara ……不过，\nline 我听说它们害怕\ncont 冰属性的招式！\n",
+            "text": "text 嗨～！\nline 未来的冠军！\npara 你终于来到这里了。\nline 只差一点了！\ncont 我会为你提供帮助的！\npara 小椿使用的宝可梦是\nline 传说中的生物——\ncont 神圣的龙宝可梦！\npara 太慢太柔弱的攻击\nline 是无法伤到它们的！\npara ……不过，\nline 我听说它们害怕\ncont 冰属性的招式！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "BlackthornGymGuideText\nBlackthornGym1F.asm"
@@ -20833,7 +20833,7 @@
     },
     {
         "Sentence": {
-            "text": "text <……> <……> <……>\nline 居然有人特地来这里……\npara 我一直这里冥想，\nline 已经参悟出了新能力！\npara 我把这个能力\nline 分给你的宝可梦吧！\ncont 请带上这个。\n",
+            "text": "text <……> <……> <……>\nline 居然有人特地来这里……\npara 我一直在这里冥想，\nline 已经参悟出了新能力！\npara 我把这个能力\nline 分给你的宝可梦吧！\ncont 请带上这个。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "HiddenPowerGuyText1\nLakeOfRageHiddenPowerHouse.asm"
@@ -21585,7 +21585,7 @@
     },
     {
         "Sentence": {
-            "text": "text 你知道球果吗？\npara 割开球状树果，\nline 去掉里面的果肉，\ncont 再装进特殊的装置中。\npara 接着就可以拿来\nline 捕捉宝可梦了！\npara 在精灵球问世之前，\nline 人们一直是都用球果\ncont 来捕捉宝可梦的哦。\n",
+            "text": "text 你知道球果吗？\npara 割开球状树果，\nline 去掉里面的果肉，\ncont 再装进特殊的装置中。\npara 接着就可以拿来\nline 捕捉宝可梦了！\npara 在精灵球问世之前，\nline 人们一直都用球果\ncont 来捕捉宝可梦的哦。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "AzaleaPokecenter1FPokefanFText\nAzaleaPokecenter1F.asm"
@@ -24553,7 +24553,7 @@
     },
     {
         "Sentence": {
-            "text": "text 大木：哎呀？\nline 你好像还没开始\ncont 收集关都的徽章啊。\npara 关都的道馆训练家们\nline 绝不比城都逊色，\ncont 其中高手如云！\ncont 你不妨去挑战一下吧。\n",
+            "text": "text 大木：哎呀？\nline 你好像还没开始\ncont 收集关都的徽章啊。\npara 关都的道馆馆主们\nline 绝不比城都逊色，\ncont 其中高手如云！\ncont 你不妨去挑战一下吧。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "OakNoKantoBadgesText\nOaksLab.asm"
@@ -26169,7 +26169,7 @@
     },
     {
         "Sentence": {
-            "text": "text <PLAYER>从阿杏那里\nline 得到了浅红徽章！\n",
+            "text": "text <PLAYER>从阿杏那里\nline 得到了粉红徽章！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Text_ReceivedSoulBadge\nFuchsiaGym.asm"
@@ -26761,7 +26761,7 @@
     },
     {
         "Sentence": {
-            "text": "text 曾今和我\nline 共同生活的宝可梦\ncont 就像是我的亲孙子……\n",
+            "text": "text 曾经和我\nline 共同生活的宝可梦\ncont 就像是我的亲孙子……\n",
             "note": "",
             "state": "Unmarked",
             "tag": "SoulHouseGrannyText\nSoulHouse.asm"
@@ -27897,7 +27897,7 @@
     },
     {
         "Sentence": {
-            "text": "text 莉佳：真是场精彩的对战。\nline 我深受感动，\ncont 这个招式学习机就送你了。\npara 里面是终极吸取。\nline 这个优秀的招式能把\ncont 向对方造成的伤害中的一半\ncont 转化为宝可梦的营养。\npara 如果可以，\nline 我希望你能用上它。\n",
+            "text": "text 莉佳：真是场精彩的对战。\nline 我深受感动，\ncont 这个招式学习器就送你了。\npara 里面是终极吸取。\nline 这个优秀的招式能把\ncont 向对方造成的伤害中的一半\ncont 转化为宝可梦的营养。\npara 如果可以，\nline 我希望你能用上它。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "ErikaExplainTMText\nCeladonGym.asm"
@@ -28465,7 +28465,7 @@
     },
     {
         "Sentence": {
-            "text": "text 呀，来得好！\nline 好久没过游客了！\npara 大叔真的很高兴哦！\nline 这个给你！\n",
+            "text": "text 呀，来得好！\nline 好久没来过游客了！\npara 大叔真的很高兴哦！\nline 这个给你！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Route2NuggetHouseFisherText\nRoute2NuggetHouse.asm"
@@ -29641,7 +29641,7 @@
     },
     {
         "Sentence": {
-            "text": "text <PLAYER>：呀，你好啊！\nline 你喜欢宝可梦嘛？\npara <PLAYER>：不是说我\nline 我是在问你啊！\npara <PLAYER>：……算了，\nline 你这人真奇怪！\n",
+            "text": "text <PLAYER>：呀，你好啊！\nline 你喜欢宝可梦吗？\npara <PLAYER>：不是说我\nline 我是在问你啊！\npara <PLAYER>：……算了，\nline 你这人真奇怪！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "CopycatText_Male_1\nCopycatsHouse2F.asm"
@@ -30177,7 +30177,7 @@
     },
     {
         "Sentence": {
-            "text": "text 喂喂，<PLAY_G>吗？\npara 孵出来的宝可梦\nline 所能学会的招式的招式中\ncont 或许藏有什么秘密！\ncont 我现在正在研究这一点。\n",
+            "text": "text 喂喂，<PLAY_G>吗？\npara 孵出来的宝可梦\nline 所能学会的招式中\ncont 或许藏有什么秘密！\ncont 我现在正在研究这一点。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "ElmPhoneInvestigatingEggMovesText\nelm.asm"

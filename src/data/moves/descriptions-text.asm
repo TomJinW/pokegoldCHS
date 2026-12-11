@@ -871,7 +871,7 @@ SafeguardDescription:
 	next "不会陷入特殊状态。@"
 
 PainSplitDescription:
-	db_w "将对手的体力加到自己上，"
+	db_w "将对手的体力加到自身，"
 	next "然后友好地平分。@"
 
 SacredFireDescription:
@@ -895,7 +895,7 @@ DragonbreathDescription:
 	next "攻击对手。@"
 
 BatonPassDescription:
-	db_w "与其他进行宝可梦替换，"
+	db_w "与其他宝可梦进行替换，"
 	next "此前的追加效果都会保留。@"
 
 EncoreDescription:
