@@ -12345,7 +12345,7 @@
     },
     {
         "Sentence": {
-            "text": "text 浅葱市宝可梦道馆\nline 馆主：阿蜜\ncont 铜墙铁壁般的少女\n",
+            "text": "text 浅葱市宝可梦道馆\nline 馆主：阿蜜\ncont 拥有铁壁般防御的女孩\n",
             "note": "",
             "state": "Unmarked",
             "tag": "OlivineGymSignText\nOlivineCity.asm"
