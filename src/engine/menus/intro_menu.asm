@@ -909,6 +909,7 @@ Intro_PlaceChrisSprite:
 	const TITLESCREENOPTION_RESTART
 	const TITLESCREENOPTION_UNUSED
 	const TITLESCREENOPTION_RESET_CLOCK
+	const TITLESCREENOPTION_US_SAVE_LANGUAGE ; CHS
 DEF NUM_TITLESCREENOPTIONS EQU const_value
 
 IntroSequence:
@@ -957,6 +958,7 @@ StartTitleScreen:
 	dw IntroSequence
 	dw IntroSequence
 	dw ResetClock
+	dw USSaveLanguage ; CHS
 
 INCLUDE "engine/movie/title.asm"
 
@@ -1054,6 +1056,11 @@ TitleScreenMain:
 	cp  D_UP + B_BUTTON + SELECT
 	jr z, .delete_save_data
 
+; CHS: the language menu for saves: Left + B + Select (only these).
+	ld a, [hl]
+	cp D_LEFT + B_BUTTON + SELECT
+	jr z, .us_save_language
+
 ; Clock can be reset by pressing Down + B + Select.
 	ld a, [hl]
 	and D_DOWN + B_BUTTON + SELECT
@@ -1068,6 +1075,10 @@ TitleScreenMain:
 
 .incave
 	ld a, TITLESCREENOPTION_MAIN_MENU
+	jr .done
+
+.us_save_language
+	ld a, TITLESCREENOPTION_US_SAVE_LANGUAGE
 	jr .done
 
 .delete_save_data
@@ -1130,6 +1141,10 @@ DeleteSaveData:
 
 ResetClock:
 	farcall _ResetClock
+	jp Init
+
+USSaveLanguage: ; CHS
+	farcall USSaveLanguageMenu
 	jp Init
 
 UpdateTitleTrailSprite:
