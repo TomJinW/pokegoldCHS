@@ -8169,7 +8169,7 @@
     },
     {
         "Sentence": {
-            "text": "text 1楼 <……> 服务柜台\nline 2楼 <……> 营业部\ncont 3楼 <……> 总务部\ncont 4楼 <……> 制作室\ncont 5楼 <……> 台长室\n",
+            "text": "text 1楼 <……> 服务柜台\nline 2楼 <……> 营业部\ncont 3楼 <……> 总务部\ncont 4楼 <……> 制作室\ncont 5楼 <……> 导播室\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower1FDirectoryText\nRadioTower1F.asm"
@@ -8217,7 +8217,7 @@
     },
     {
         "Sentence": {
-            "text": "text 居然说上面的楼层\nline “闲人免入”……\npara 这可真是前所未闻，\nline 台长最近很不对劲啊。\n",
+            "text": "text 居然说上面的楼层\nline “闲人免入”……\npara 这可真是前所未闻，\nline 导播最近很不对劲啊。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower2FBlackBelt1Text\nRadioTower2F.asm"
@@ -8225,7 +8225,7 @@
     },
     {
         "Sentence": {
-            "text": "text 所有地方都能自由参观。\nline 台长终于又变回了\ncont 以前那个和善的台长！\n",
+            "text": "text 所有地方都能自由参观。\nline 导播终于又变回了\ncont 以前那个和善的导播！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower2FBlackBelt2Text\nRadioTower2F.asm"
@@ -8377,7 +8377,7 @@
     },
     {
         "Sentence": {
-            "text": "text 这帮家伙的老大\nline 锁在门里面不出来。\npara 就算是从内部上锁，\nline 台长也有办法打开！\npara 台长现在在5楼！\nline 求你了，去救救他吧！\n",
+            "text": "text 这帮家伙的老大\nline 锁在门里面不出来。\npara 就算是从内部上锁，\nline 导播也有办法打开！\npara 导播现在在5楼！\nline 求你了，去救救他吧！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower3FCooltrainerFPleaseSaveDirectorText\nRadioTower3F.asm"
@@ -8385,7 +8385,7 @@
     },
     {
         "Sentence": {
-            "text": "text 台长没事吧？\n",
+            "text": "text 导播没事吧？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower3FCooltrainerFIsDirectorSafeText\nRadioTower3F.asm"
@@ -8593,7 +8593,7 @@
     },
     {
         "Sentence": {
-            "text": "text 你打算救台长？\nline 这可不太现实啊。\ncont 因为我会在这打倒你！\n",
+            "text": "text 你打算救导播？\nline 这可不太现实啊。\ncont 因为我会在这打倒你！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "GruntM10SeenText\nRadioTower4F.asm"
@@ -8713,7 +8713,7 @@
     },
     {
         "Sentence": {
-            "text": "text 很期待这句台词吧！\nline 本大爷在给你演戏呢！\npara 为了顺利劫持电台，\nline 我特意假扮成真货！\npara 哈——哈哈，你一定\nline 很想知道台长在哪吧！\npara 我当然可以告诉你啊。\nline 如果你能赢我的话！\n",
+            "text": "text 很期待这句台词吧！\nline 本大爷在给你演戏呢！\npara 为了顺利劫持电台，\nline 我特意假扮成真货！\npara 哈——哈哈，你一定\nline 很想知道导播在哪吧！\npara 我当然可以告诉你啊。\nline 如果你能赢我的话！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "FakeDirectorTextBefore2\nRadioTower5F.asm"
@@ -8721,7 +8721,7 @@
     },
     {
         "Sentence": {
-            "text": "text 明，明白了……\nline 这就告诉你台长在哪。\n",
+            "text": "text 明，明白了……\nline 这就告诉你导播在哪。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "FakeDirectorWinText\nRadioTower5F.asm"
@@ -8729,7 +8729,7 @@
     },
     {
         "Sentence": {
-            "text": "text 真正的台长……\npara 被关在地下仓库里！\npara 知道地下仓库吗？\nline 在地下通道深之又深处。\ncont 你大概到不了那里吧……\n",
+            "text": "text 真正的导播……\npara 被关在地下仓库里！\npara 知道地下仓库吗？\nline 在地下通道深之又深处。\ncont 你大概到不了那里吧……\n",
             "note": "",
             "state": "Unmarked",
             "tag": "FakeDirectorTextAfter\nRadioTower5F.asm"
@@ -8785,7 +8785,7 @@
     },
     {
         "Sentence": {
-            "text": "text 台长：啊，<PLAY_G>！\nline 真是太感谢你了。\npara 你的奋勇表现\nline 拯救了全国的宝可梦。\npara 这是我的一点心意，\nline 希望你不要嫌弃啊。\n",
+            "text": "text 导播：啊，<PLAY_G>！\nline 真是太感谢你了。\npara 你的奋勇表现\nline 拯救了全国的宝可梦。\npara 这是我的一点心意，\nline 希望你不要嫌弃啊。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower5FDirectorThankYouText\nRadioTower5F.asm"
@@ -8793,7 +8793,7 @@
     },
     {
         "Sentence": {
-            "text": "text 过去满金市也有一座塔。\nline 因为太过古老，成了危房。\ncont 于是就改建成了播音塔。\npara 施工的时候，\nline 在那座塔的最上面\ncont 发现了这个羽毛。\npara 据说啊，在很久以前\nline 满金市的上空也\ncont 飞过了一只巨大的宝可梦。\npara 位于缘朱市的铃铛塔上\nline 好像会出现类似的宝可梦，\ncont 这或许就是它掉落的物品。\npara 那么，\nline 我就先回台长室了。\n",
+            "text": "text 过去满金市也有一座塔。\nline 因为太过古老，成了危房。\ncont 于是就改建成了播音塔。\npara 施工的时候，\nline 在那座塔的最上面\ncont 发现了这个羽毛。\npara 据说啊，在很久以前\nline 满金市的上空也\ncont 飞过了一只巨大的宝可梦。\npara 位于缘朱市的铃铛塔上\nline 好像会出现类似的宝可梦，\ncont 这或许就是它掉落的物品。\npara 那么，\nline 我就先回导播室了。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower5FDirectorDescribeRainbowWingText\nRadioTower5F.asm"
@@ -8801,7 +8801,7 @@
     },
     {
         "Sentence": {
-            "text": "text 过去满金市也有一座塔。\nline 因为太过古老，成了危房。\ncont 于是就改建成了播音塔。\npara 施工的时候，\nline 在那座塔的最上面\ncont 发现了这个羽毛。\npara 据说啊，在很久以前\nline 满金市的上空也\ncont 飞过了一只巨大的宝可梦。\npara 湛蓝市附近的漩涡岛\nline 好像会出现类似的宝可梦，\ncont 这或许就是它掉落的物品。\npara 那么，\nline 我就先回台长室了。\n",
+            "text": "text 过去满金市也有一座塔。\nline 因为太过古老，成了危房。\ncont 于是就改建成了播音塔。\npara 施工的时候，\nline 在那座塔的最上面\ncont 发现了这个羽毛。\npara 据说啊，在很久以前\nline 满金市的上空也\ncont 飞过了一只巨大的宝可梦。\npara 湛蓝市附近的漩涡岛\nline 好像会出现类似的宝可梦，\ncont 这或许就是它掉落的物品。\npara 那么，\nline 我就先回导播室了。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower5FDirectorDescribeSilverWingText\nRadioTower5F.asm"
@@ -8809,7 +8809,7 @@
     },
     {
         "Sentence": {
-            "text": "text 台长：<PLAY_G>，\nline 我非常非常喜欢宝可梦。\ncont 所以才想到通过广播\ncont 来传播这份心意。\npara 如果节目让人喜闻乐见，\nline 那我就太高兴了。\n",
+            "text": "text 导播：<PLAY_G>，\nline 我非常非常喜欢宝可梦。\ncont 所以才想到通过广播\ncont 来传播这份心意。\npara 如果节目让人喜闻乐见，\nline 那我就太高兴了。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower5FDirectorText\nRadioTower5F.asm"
@@ -8825,7 +8825,7 @@
     },
     {
         "Sentence": {
-            "text": "text 5楼 <……> 台长室\n",
+            "text": "text 5楼 <……> 导播室\n",
             "note": "",
             "state": "Unmarked",
             "tag": "RadioTower5FDirectorsOfficeSignText\nRadioTower5F.asm"
@@ -11193,7 +11193,7 @@
     },
     {
         "Sentence": {
-            "text": "text 台长：……你、你是？\nline 啊，你是来救我的吗？\ncont 真的是非常感谢啊。\npara 对、对了！\nline 播音塔现在怎么样了？\npara 什么？到处都有火箭队！\nline 明白了！\ncont 这个钥匙卡交给你了。\n",
+            "text": "text 导播：……你、你是？\nline 啊，你是来救我的吗？\ncont 真的是非常感谢啊。\npara 对、对了！\nline 播音塔现在怎么样了？\npara 什么？到处都有火箭队！\nline 明白了！\ncont 这个钥匙卡交给你了。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "DirectorIntroText\nGoldenrodUndergroundWarehouse.asm"
@@ -11201,7 +11201,7 @@
     },
     {
         "Sentence": {
-            "text": "text 台长：只要有这个，\nline 就能打开3楼的卷帘门。\n",
+            "text": "text 导播：只要有这个，\nline 就能打开3楼的卷帘门。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "DirectorCardKeyText\nGoldenrodUndergroundWarehouse.asm"
@@ -26665,7 +26665,7 @@
     },
     {
         "Sentence": {
-            "text": "text 因为发电厂修复，\nline 终于能播放广播节目了。\ncont 台长非常高兴啊。\n",
+            "text": "text 因为发电厂修复，\nline 终于能播放广播节目了。\ncont 导播非常高兴啊。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "LavenderPokecenter1FYoungsterText_ReturnedMachinePart\nLavenderPokecenter1F.asm"
@@ -26833,7 +26833,7 @@
     },
     {
         "Sentence": {
-            "text": "text 1楼 <……> 服务柜台\nline 2楼 <……> 营业部\ncont 3楼 <……> 总务部\ncont 4楼 <……> 制作室\ncont 5楼 <……> 台长室\n",
+            "text": "text 1楼 <……> 服务柜台\nline 2楼 <……> 营业部\ncont 3楼 <……> 总务部\ncont 4楼 <……> 制作室\ncont 5楼 <……> 导播室\n",
             "note": "",
             "state": "Unmarked",
             "tag": "LavRadioTower1FDirectoryText\nLavRadioTower1F.asm"
