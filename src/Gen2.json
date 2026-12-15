@@ -26817,7 +26817,7 @@
     },
     {
         "Sentence": {
-            "text": "text 嗨——！\nline 我是音乐节目的\ncont 超级导播！\npara 哎呀，你的宝可装置……\nline 好遗憾啊，你现在\ncont 还收不到我的节目！\npara 想要收听的话，\nline 就要有升级版本的广播卡！\n",
+            "text": "text 嗨——！\nline 我是音乐节目的\ncont 超级编导！\npara 哎呀，你的宝可装置……\nline 好遗憾啊，你现在\ncont 还收不到我的节目！\npara 想要收听的话，\nline 就要有升级版本的广播卡！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "LavRadioTower1FSuperNerd2Text\nLavRadioTower1F.asm"
@@ -26825,7 +26825,7 @@
     },
     {
         "Sentence": {
-            "text": "text 嗨——！\nline 我是音乐节目的\ncont 超级导播！\npara 我正在播放\nline 优美的旋律哦！\ncont 请多关照哦！\n",
+            "text": "text 嗨——！\nline 我是音乐节目的\ncont 超级编导！\npara 我正在播放\nline 优美的旋律哦！\ncont 请多关照哦！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "LavRadioTower1FSuperNerd2Text_GotExpnCard\nLavRadioTower1F.asm"
