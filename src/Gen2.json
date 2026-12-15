@@ -23537,7 +23537,7 @@
     },
     {
         "Sentence": {
-            "text": "text 在宝可梦中心\nline 2楼的竞技场中\ncont 可以进行连接对战。\npara 墙上可以看到自己的成绩，\nline 所以不能输太惨啊。\n",
+            "text": "text 在宝可梦中心\nline 2楼的圆形竞技场中\ncont 可以进行连接对战。\npara 墙上可以看到自己的成绩，\nline 所以不能输太惨啊。\n",
             "note": "",
             "state": "Unmarked",
             "tag": "GoldenrodPokecenter1FGameboyKidText\nGoldenrodPokecenter1F.asm"
@@ -26425,7 +26425,7 @@
     },
     {
         "Sentence": {
-            "text": "text 欢迎来到宝可梦\nline 连接俱乐部竞技场！\npara 您在这里可以与朋友\nline 一起游玩宝可梦对战。\npara 要进行对战吗？\n",
+            "text": "text 欢迎来到宝可梦\nline 连接俱乐部圆形竞技场！\npara 您在这里可以与朋友\nline 一起游玩宝可梦对战。\npara 要进行对战吗？\n",
             "note": "",
             "state": "Unmarked",
             "tag": "Text_BattleReceptionistIntro\nPokecenter2F.asm"
