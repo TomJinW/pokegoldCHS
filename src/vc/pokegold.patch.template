@@ -249,9 +249,9 @@ Dark0 = 4
 MotionBEnable0 = 3                                            
 MotionBlur0 = 10                                                                                                         
 ConditionType = 0                                                 
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}        
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }        
-ConditionValueC = {dws_ "F"            "I"              "S"              "S"              "U"              "R"             }        
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}        
+ConditionValueB = {dws_ == == == ==}        
+ConditionValueC = {dws_ 0x07 0x10 0x0C 0x07}        
  
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x92 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7f value = 0x84 
@@ -272,9 +272,9 @@ Dark0 = 4
 MotionBEnable0 = 3                                                         
 MotionBlur0 = 10                                                           
 ConditionType = 0                                                          
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}                 
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }                 
-ConditionValueC = {dws_ "S"            "E"              "L"              "F"              "D"              "E"             }  
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}                 
+ConditionValueB = {dws_ == == == ==}                 
+ConditionValueC = {dws_ 0x19 0x30 0x05 0x34}  
 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x93
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7f value = 0x87
@@ -293,10 +293,10 @@ DarkEnable0 = 1
 Dark0 = 4                                                             
 MotionBEnable0 = 3                                                     
 MotionBlur0 = 10                                                      
-ConditionType = 0                                                      
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}             
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }             
-ConditionValueC = {dws_ "T"            "H"              "U"              "N"              "D"              "E"             }   
+ConditionType = 11                                                      
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 00 wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 00 wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 00 wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 00 wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}             
+ConditionValueB = {dws_ == == == == || == == == == || == == == == || == == == == == || == == == ==}             
+ConditionValueC = {dws_ 0x0B 0xAB 0x07 0x23 00 0x07 0x23 0x09 0xB9 00 0x0F 0xA6 0x11 0x2A 00 0x07 0x23 0x06 0x9B 0x05 00 0x06 0xC8 0x0B 0xAB}   
 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x87
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7f value = 0x98
@@ -317,10 +317,10 @@ DarkEnable0 = 1
 Dark0 = 5                                                               
 MotionBEnable0 = 3                                                      
 MotionBlur0 = 16                                                        
-ConditionType = 0                                                                                
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}              
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }              
-ConditionValueC = {dws_ "H"            "Y"              "P"              "E"              "R"              "<SPACE>"       }    
+ConditionType = 11                                                                                
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 00 wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}              
+ConditionValueB = {dws_ == == == == || == == == ==}              
+ConditionValueC = {dws_ 0x0E 0x0E 0x09 0x77 00 0x05 0x76 0x0F 0x35}    
 
 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x87
@@ -342,9 +342,9 @@ Dark0 = 4
 MotionBEnable0 = 3                                                      
 MotionBlur0 = 11                                                        
 ConditionType = 0                                                                                
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}              
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }              
-ConditionValueC = {dws_ "H"            "O"              "R"              "N"              "<SPACE>"        "D"             }    
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}              
+ConditionValueB = {dws_ == == == ==}              
+ConditionValueC = {dws_ 0x0A 0x63 0x19 0x47}    
 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x84
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7f value = 0x97
@@ -365,9 +365,9 @@ Dark0 = 5
 MotionBEnable0 = 3                                                      
 MotionBlur0 = 11                                                        
 ConditionType = 0                                                                                
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}              
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }              
-ConditionValueC = {dws_ "E"            "X"              "P"              "L"              "O"              "S"             }   
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}              
+ConditionValueB = {dws_ == == == ==}              
+ConditionValueC = {dws_ 0x06 0xC9 0x05 0x34}   
 
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7e value = 0x85
 ;******0xcccccccccffffffff8***********---------------   Mem Write: pc32 = 0x3180 addr = 0xcf7f value = 0x8b
@@ -385,9 +385,9 @@ Dark0 = 4
 MotionBEnable0 = 3                                                      
 MotionBlur0 = 11                                                        
 ConditionType = 0                                                                                
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5}              
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==              }              
-ConditionValueC = {dws_ "F"            "L"              "A"              "S"              "H"              "@"             }   
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3}              
+ConditionValueB = {dws_ == == == ==}              
+ConditionValueC = {dws_ 0x0F 0x46 0x08 0xCA}   
 
 
 
@@ -418,9 +418,9 @@ Dark0 = 5
 MotionBEnable0 = 3                                                                                                                               
 MotionBlur0 = 11                                                                                                                                 
 ConditionType = 0                                                                                                                                
-ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wStringBuffer2+4 wStringBuffer2+5 wBattleAnimTileDict+2}                                                                              
-ConditionValueB = {dws_ ==             ==               ==               ==               ==               ==               ==                   }                                                                                 
-ConditionValueC = {dws_ "P"            "R"              "E"              "S"              "E"              "N"              ANIM_GFX_BUBBLE      }                                                                                 
+ConditionValueA = {dws_ wStringBuffer2 wStringBuffer2+1 wStringBuffer2+2 wStringBuffer2+3 wBattleAnimTileDict+2}                                                                              
+ConditionValueB = {dws_ == == == == ==}                                                                                 
+ConditionValueC = {dws_ 0x0B 0xC5 0x11 0x9B ANIM_GFX_BUBBLE}                                                                                 
 
                                                    
 
