@@ -170,6 +170,24 @@ ReceivedSpearowMailText:
 	db   "DARK CAVE leads"
 	next "to another road@"
 
+; CHS: CheckPokeMail also accepts the mail given by the original games (right
+; after the message above; ends with -1)
+OriginalSpearowMailTexts:
+	; (split: tools/_importTextData.py replaces the whole strings)
+	db   "DARK CAVE ", "leads" ; English
+	next "to another ", "road@"
+	db   "ANTRE NOIRE    " ; French
+	next "m", $bb, "ne autre part@" ; mène
+	db   "FINSTERH", $c1, "HLE   " ; German Gold and Silver (Ö)
+	next "ist ein Pfad   @"
+	db   "DUNKELH", $c1, "HLE    " ; German Crystal
+	next "ist ein Pfad   @"
+	db   "CUEVA OSCURA da" ; Spanish
+	next "a otro camino  @"
+	db   "GR", $e8, "SCURA va ad " ; Italian
+	next "un altro PERC", $e8, " @"
+	db -1
+
 Route31YoungsterScript:
 	jumptextfaceplayer Route31YoungsterText
 

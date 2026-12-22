@@ -148,24 +148,25 @@ CheckPokeMail::
 	pop bc
 
 ; Compare the mail message, byte for byte, with the expected message.
-	ld a, MAIL_MSG_LENGTH + 1 ;ld a, MAIL_MSG_LENGTH
-	ld [wTempByteValue], a
-.loop
-	ld a, [de]
-	ld c, a
+; CHS: the expected messages are a list ending with -1, any of which matches
+; (Route 31: the Chinese mail, then those given by the original games).
+.next_message
+	push de
+	call .CompareMessage
+	pop de
+	jr nc, .done
+.skip
 	ld a, b
 	call GetFarByte
-	cp CHARVAL("@")
-	jr z, .done
-	cp c
-	ld a, POKEMAIL_WRONG_MAIL
-	jr nz, .close_sram_return
 	inc hl
-	inc de
-	ld a, [wTempByteValue]
-	dec a
-	ld [wTempByteValue], a
-	jr nz, .loop
+	cp CHARVAL("@")
+	jr nz, .skip
+	ld a, b
+	call GetFarByte
+	cp -1
+	jr nz, .next_message
+	ld a, POKEMAIL_WRONG_MAIL
+	jr .close_sram_return
 
 .done
 	farcall CheckCurPartyMonFainted
@@ -186,6 +187,30 @@ CheckPokeMail::
 
 .return
 	ld [wScriptVar], a
+	ret
+
+.CompareMessage:
+; Compare the mail message at de with the expected message at b:hl; carry if
+; they differ (hl on the first difference).
+	ld a, MAIL_MSG_LENGTH + 1 ; for full length msg
+	ld [wTempByteValue], a
+.loop
+	ld a, [de]
+	ld c, a
+	ld a, b
+	call GetFarByte
+	cp CHARVAL("@")
+	ret z ; nc
+	cp c
+	scf
+	ret nz
+	inc hl
+	inc de
+	ld a, [wTempByteValue]
+	dec a
+	ld [wTempByteValue], a
+	jr nz, .loop
+	and a
 	ret
 
 GivePokeMail::
