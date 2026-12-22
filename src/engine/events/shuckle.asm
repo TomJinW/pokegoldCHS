@@ -38,7 +38,12 @@ GiveShuckle:
 	dec a
 	ld hl, wPartyMonNicknames
 	call SkipNames
-	ld de, SpecialShuckleNickname
+	ld de, SpecialShuckleNickname ; CHS: the English names with the English Pokémon names setting
+	ld a, [wEngPKMNNameMark]
+	cp 1
+	jr nz, .got_nickname
+	ld de, SpecialShuckleNicknameENG
+.got_nickname
 	call CopyName2
 
 ; OT.
@@ -47,6 +52,11 @@ GiveShuckle:
 	ld hl, wPartyMonOTs
 	call SkipNames
 	ld de, SpecialShuckleOT
+	ld a, [wEngPKMNNameMark]
+	cp 1
+	jr nz, .got_ot
+	ld de, SpecialShuckleOTENG
+.got_ot
 	call CopyName2
 
 ; Engine flag for this event.
@@ -66,6 +76,7 @@ SpecialShuckleOT:
 	db_w "诚儿@" ; CHS: given by the Chinese versions up to v1.5.1
 ; CHS: a Shuckle given by the original games can be returned too
 ; ("@" apart: tools/_importTextData.py replaces "MANIA@")
+SpecialShuckleOTENG:
 	db "MANIA", "@" ; English, French
 	db $8c, $80, $8d, $c9, $80, "@" ; Spanish, MANÍA
 	db "GABRIELE", "@" ; German
@@ -74,6 +85,9 @@ ShuckleOTsEnd:
 
 SpecialShuckleNickname:
 	db "SHUCKIE@"
+
+SpecialShuckleNicknameENG:
+	db "SHUCKIE", "@"
 
 ReturnShuckie:
 	farcall SelectMonFromParty
