@@ -63,6 +63,14 @@ GiveShuckle:
 
 SpecialShuckleOT:
 	db "MANIA@"
+	db_w "诚儿@" ; CHS: given by the Chinese versions up to v1.5.1
+; CHS: a Shuckle given by the original games can be returned too
+; ("@" apart: tools/_importTextData.py replaces "MANIA@")
+	db "MANIA", "@" ; English, French
+	db $8c, $80, $8d, $c9, $80, "@" ; Spanish, MANÍA
+	db "GABRIELE", "@" ; German
+	db "MATTIA", "@" ; Italian
+ShuckleOTsEnd:
 
 SpecialShuckleNickname:
 	db "SHUCKIE@"
@@ -92,16 +100,30 @@ ReturnShuckie:
 	ld a, [wCurPartyMon]
 	ld hl, wPartyMonOTs
 	call SkipNames
-	ld de, SpecialShuckleOT
+	ld de, SpecialShuckleOT ; CHS: any of the names from there to ShuckleOTsEnd
 .CheckOT:
+	push hl
+.CheckOTChar:
 	ld a, [de]
 	cp [hl]
-	jr nz, .DontReturn
-	cp CHARVAL("@")
-	jr z, .done
+	jr nz, .NextOT
 	inc de
 	inc hl
-	jr .CheckOT
+	cp CHARVAL("@")
+	jr nz, .CheckOTChar
+	pop hl
+	jr .done
+
+.NextOT:
+	ld a, [de]
+	inc de
+	cp CHARVAL("@")
+	jr nz, .NextOT
+	pop hl
+	ld a, e
+	cp LOW(ShuckleOTsEnd)
+	jr nz, .CheckOT
+	jr .DontReturn
 
 .done
 	farcall CheckCurPartyMonFainted
