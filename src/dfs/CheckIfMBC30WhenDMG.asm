@@ -12,8 +12,8 @@
 DetectGBModel:
 	ld hl, $0149 ; read ROM header
 	ld a, [hl]
-	cp 5
-	jp z, DetectGBModelMBC30
+	cp 3 ; 32 KB: the GBC-only version. Any other size (64 KB MBC30,
+	jp nz, DetectGBModelMBC30 ; 128 KB MBC5) can run on DMG models
 
 DetectGBModelMBC3:
 	ldh a, [hCGB]
