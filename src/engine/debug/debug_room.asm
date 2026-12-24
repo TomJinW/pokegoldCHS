@@ -1238,12 +1238,7 @@ DebugRoom_DayHTimeString:
 	db "DAY     H<LF>TIME@"
 
 DebugRoom_GetClock:
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
-	xor a
-	ld [MBC3LatchClock], a
-	inc a
-	ld [MBC3LatchClock], a
+	call BeginRTCAccess
 	ld b, RTC_DH - RTC_S + 1
 	ld c, RTC_S
 .loop
@@ -1258,8 +1253,7 @@ DebugRoom_GetClock:
 	ret
 
 DebugRoom_SetClock:
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
+	call BeginRTCAccess
 	ld b, RTC_DH - RTC_S + 1
 	ld c, RTC_S
 .loop

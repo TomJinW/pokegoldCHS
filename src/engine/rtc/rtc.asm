@@ -1,7 +1,5 @@
 StopRTC: ; unreferenced
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
-	call LatchClock
+	call BeginRTCAccess
 	ld a, RTC_DH
 	ld [MBC3SRamBank], a
 	ld a, [MBC3RTC]
@@ -11,9 +9,7 @@ StopRTC: ; unreferenced
 	ret
 
 StartRTC:
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
-	call LatchClock
+	call BeginRTCAccess
 	ld a, RTC_DH
 	ld [MBC3SRamBank], a
 	ld a, [MBC3RTC]
@@ -74,17 +70,16 @@ StageRTCTimeForSave:
 	ret
 
 SaveRTC:
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
-	call LatchClock
+	ld a, BANK(sRTCStatusFlags)
+	call OpenSRAM
+	xor a
+	ld [sRTCStatusFlags], a
+	call CloseSRAM
+	call BeginRTCAccess
 	ld hl, MBC3RTC
 	ld a, RTC_DH
 	ld [MBC3SRamBank], a
 	res 7, [hl]
-	ld a, BANK(sRTCStatusFlags)
-	ld [MBC3SRamBank], a
-	xor a
-	ld [sRTCStatusFlags], a
 	call CloseSRAM
 	ret
 
@@ -118,9 +113,7 @@ _FixDays:
 	ret
 
 _GetClock:
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
-	call LatchClock
+	call BeginRTCAccess
 	ld a, RTC_DH
 	ld [MBC3SRamBank], a
 	ld a, [MBC3RTC]

@@ -28,6 +28,10 @@ DEF SRAM_ENABLE  EQU $0a
 
 DEF NUM_SRAM_BANKS EQU 4
 
+; Cartridge header
+DEF CARTRIDGE_TYPE EQU $0147
+DEF CART_TYPE_MBC5 EQU $19 ; the MBC5 types are $19-$1e; none of them has a clock
+
 DEF RTC_S  EQU $08 ; Seconds   0-59 (0-3Bh)
 DEF RTC_M  EQU $09 ; Minutes   0-59 (0-3Bh)
 DEF RTC_H  EQU $0a ; Hours     0-23 (0-17h)

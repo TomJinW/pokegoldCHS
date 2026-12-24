@@ -14,20 +14,25 @@ LatchClock::
 UpdateTime::
 	call GetClock
 	call FixDays
+.fix_time
 	call FixTime
+; read again if TickSoftwareClock ran in the middle of FixTime
+	call HasRTC
+	jr c, .done
+	ld hl, wStartSecond
+	ldh a, [hSeconds]
+	cp [hl]
+	jr nz, .fix_time
+.done
 	farcall GetTimeOfDay
 	ret
 
 GetClock::
 ; store clock data in hRTCDayHi-hRTCSeconds
 
-; enable clock r/w
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
+	call BeginRTCAccess
 
 ; clock data is 'backwards' in hram
-
-	call LatchClock
 	ld hl, MBC3SRamBank
 	ld de, MBC3RTC
 
@@ -189,11 +194,11 @@ InitTime::
 	ret
 
 ClearClock::
-	call .ClearhRTC
+	call ClearhRTC
 	call SetClock
 	ret
 
-.ClearhRTC:
+ClearhRTC:
 	xor a
 	ldh [hRTCSeconds], a
 	ldh [hRTCMinutes], a
@@ -205,14 +210,11 @@ ClearClock::
 SetClock::
 ; set clock data from hram
 
-; enable clock r/w
-	ld a, SRAM_ENABLE
-	ld [MBC3SRamEnable], a
+	call BeginRTCAccess
 
 ; set clock data
 ; stored 'backwards' in hram
 
-	call LatchClock
 	ld hl, MBC3SRamBank
 	ld de, MBC3RTC
 

@@ -24,11 +24,6 @@ GameTimer::
 	bit GAME_TIMER_PAUSED_F, [hl]
 	ret z
 
-; Is the timer already capped?
-	ld hl, wGameTimeCap
-	bit 0, [hl]
-	ret nz
-
 ; +1 frame
 	ld hl, wGameTimeFrames
 	ld a, [hl]
@@ -43,6 +38,13 @@ GameTimer::
 .second
 	xor a
 	ld [hl], a
+
+	call TickSoftwareClock
+
+; Is the timer already capped?
+	ld hl, wGameTimeCap
+	bit 0, [hl]
+	ret nz
 
 ; +1 second
 	ld hl, wGameTimeSeconds
