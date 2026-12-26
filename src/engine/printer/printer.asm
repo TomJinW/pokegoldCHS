@@ -439,7 +439,7 @@ PrintPartymon:
 	ldh [hBGMapMode], a
 	farcall PrintPartyMonPage1
 	call WaitBGMap
-	ln a, 1, 0 ; to be loaded to wPrinterMargins
+	ln a, 1, 3 ; to be loaded to wPrinterMargins; CHS: one page now, with the feed after it
 	call Printer_PrepareTilemapForPrint
 
 	ld hl, hVBlank

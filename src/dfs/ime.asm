@@ -116,6 +116,7 @@ imeInput::
 	ret
 .eng
 	ld b, a
+	call CloseSRAM ; CHS: as the two-byte path does
 	ld a, [wIMEtmpBuffer]
 	bit 0, a
 	jr z, InputPinyin

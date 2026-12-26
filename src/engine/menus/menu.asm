@@ -607,15 +607,12 @@ ASSERT LOW(sDFSCache) == 0, "Error wDFSCache is not $XX00 !"
 	ld de, wDFSCode
 	ld bc, DFS_CACHE_SIZE
 
-	ld a, [MBC3SRamBank]
-	and a, 7
-	ldh [hTmpSpace], a
+; CHS: the SRAM bank register cannot be read back ($4000 reads the ROM): SRAM
+; is closed after the copy, and the DMG paths below open the banks they need
 	ld a, BANK(sDFSCache)
 	call OpenSRAM
 	call CopyBytes
 	call CloseSRAM
-	ldh a, [hTmpSpace]
-	call OpenSRAM
 
 
 	pop de
@@ -719,6 +716,9 @@ _ExitMenu::
 
 	xor a
 	ldh [rSVBK], a
+; CHS: on a DMG the restore leaves the SRAM bank of the font cache selected when
+; its last tile is a glyph: back to the window stack's
+	call OpenSWindowStackSRAMOnlyDMG
 	; ld [wIfCurrentlyRestoringWindow], a
 	; ldh [rKEY1], a   ; 
 	; ei ; 中断
