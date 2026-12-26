@@ -676,8 +676,6 @@ PokedexShow2:
 	ld [hl] , LOW(CHARMAP_W_CHAR)
 	inc hl
 	ld [hl], CHARVAL("<DONE>")
-	ld hl, wPokedexShowPointerAddr
-	call CopyRadioTextToRAM
 	pop hl
 	pop af
 	call CopyDexEntryPart2
@@ -732,18 +730,18 @@ CopyDexEntry:
 	call CopyDexEntryPart1
 	dec hl
 	ld [hl], CHARVAL("<DONE>")
-	ld hl, wPokedexShowPointerAddr
-	call CopyRadioTextToRAM
 	pop hl
 	pop af
 	call CopyDexEntryPart2
 	ret
 
 CopyDexEntryPart1:
-	ld de, wPokedexShowPointerBank
-	ld bc, 14 * 2;SCREEN_WIDTH - 1
+; CHS: a line is up to 14 two-byte characters; built in wRadioText itself (at
+; wPokedexShowPointerAddr, 28 bytes ran over wOTPartyCount and the species list)
+	ld de, wRadioText + 2
+	ld bc, 14 * 2
 	call FarCopyBytes
-	ld hl, wPokedexShowPointerAddr
+	ld hl, wRadioText
 	ld [hl], TX_START
 	inc hl
 	ld [hl], CHARVAL("<LINE>")

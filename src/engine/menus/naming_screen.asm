@@ -1445,6 +1445,19 @@ INCBIN "gfx/naming_screen/mail.2bpp"
 	; ld de, MailEntry_Uppercase
 	ld a, CHARVAL("@")
 	ld [wIMEPinyin], a
+; CHS: the Chinese input mode, as the layout drawn here (the name screen leaves
+; its own mode and table in these)
+	xor a
+	ld [wIMEtmpBuffer], a
+	ld [wIMELine], a
+	inc a
+	ld [wIMEMaxLine], a
+	ld a, LOW(CharTB_)
+	ld [wIMEAddr], a
+	ld a, HIGH(CharTB_)
+	ld [wIMEAddr + 1], a
+	ld a, BANK(CharTB_)
+	ld [wIMEBank], a
 	ld de, ChineseInput
 
 .PlaceMailCharset:
