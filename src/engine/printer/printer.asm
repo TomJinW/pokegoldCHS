@@ -318,9 +318,16 @@ PrintMailAndExit:
 
 
 	push af
+; CHS: Portrait Mail has the Pokémon's picture at BG tiles $00-$30
+	ld a, [wCurMailIndex]
+	cp PORTRAITMAIL_INDEX
+	ld a, %101 ; the font at $42
+	jr z, .got_mode
 	xor a
+.got_mode
 	ldh [hCurrentPrintMode], a
 	call LoadPrinterFont
+	xor a
 	ldh [hPrinter], a
 	call Printer_PlayMusic
 
@@ -1277,8 +1284,13 @@ LoadPrinterFont:
 	ldh a, [hCurrentPrintMode]
 	bit 1, a
 	jr nz, .finish
+	bit 2, a
+	ld hl, vTiles2 + $42 tiles
+	ld a, $42
+	jr nz, .got_offset
 	ld hl, vTiles2 + $3b tiles
 	ld a, $3b
+.got_offset
 	ldh [hCurrentPrintTileIDOffset], a
 .finish
 	ldh a, [hCurrentPrintMode]
