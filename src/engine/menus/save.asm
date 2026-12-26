@@ -422,9 +422,14 @@ SaveOptions:
 	and ~(1 << NO_TEXT_SCROLL)
 	ld [sOptions], a
 
+	call CloseSRAM
+
+; CHS: sENGMark is in SRAM bank 0 (in bank 1 that address is the DVs of the
+; fourth mon of sHallOfFame28)
+	ld a, BANK(sENGMark)
+	call OpenSRAM
 	ld a, [wEngPKMNNameMark]
 	ld [sENGMark], a
-
 	jp CloseSRAM
 
 SavePlayerData:
@@ -633,9 +638,8 @@ TryLoadSaveData:
 	and a
 	jr z, .backup
 
-	ld a, BANK(sPlayerData)
+	ld a, BANK(sENGMark) ; CHS: SRAM bank 0, as SaveOptions writes it
 	call OpenSRAM
-
 	ld a, [sENGMark]
 	cp 1
 	ld a, 0
@@ -643,7 +647,10 @@ TryLoadSaveData:
 	ld a, 1
 .CHS
 	ld [wEngPKMNNameMark], a
+	call CloseSRAM
 
+	ld a, BANK(sPlayerData)
+	call OpenSRAM
 	ld hl, sPlayerData + wStartDay - wPlayerData
 	ld de, wStartDay
 	ld bc, 14
