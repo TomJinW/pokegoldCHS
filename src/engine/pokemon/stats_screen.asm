@@ -847,14 +847,12 @@ LoadGreenPage:
 	ld a, [wTempMonItem]
 	and a
 	ld de, .ThreeDashes
-	jr z, .got_item_name
+	jr z, .GPnormal ; CHS: no item (GetItemName's own flags were tested below: z for TM01)
 	ld b, a
 	farcall TimeCapsule_ReplaceTeruSama
 	ld a, b
 	ld [wNamedObjectIndex], a
 	call GetItemName
-.got_item_name
-	jr z, .GPnormal
 	ld a, [wTempMonItem]
 	cp TM01
 	jr c, .GPisItem
