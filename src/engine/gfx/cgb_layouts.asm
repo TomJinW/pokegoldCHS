@@ -181,7 +181,7 @@ _CGB_StatsScreenHPPals:
 	call LoadPalette_White_Col1_Col2_Black ; exp palette
 	ld hl, StatsScreenPagePals
 	ld de, wBGPals1 palette 3
-	ld bc, 4 palettes ;ld bc, 3 palettes ; pink, green, and blue page palettes
+	ld bc, 3 palettes ; pink, green, and blue page palettes (CHS: was 4: the table has three)
 	call CopyBytes
 	call WipeAttrmap
 

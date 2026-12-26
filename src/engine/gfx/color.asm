@@ -586,7 +586,7 @@ CGB_ApplyPartyMenuHPPals:
 	dec a
 	jr .loop
 .done
-	lb bc, 2, 8
+	lb bc, 2, 7 ; CHS: from column 13 to the screen's edge (8 ran into column 0 of the next row)
 	ld a, e
 	call FillBoxCGB
 	ret
