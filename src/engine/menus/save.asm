@@ -455,9 +455,6 @@ SavePokemonData:
 	ld de, sPokemonData
 	ld bc, wPokemonDataEnd - wPokemonData
 	call CopyBytes
-	ld de, sPokemonData + (wBestMagikarpLengthFeet - wPokemonData) ; CHS
-	ld b, BANK(sPokemonData)
-	farcall WriteUSMagikarpLength
 	call CloseSRAM
 	ret
 
@@ -537,9 +534,6 @@ SaveBackupPokemonData:
 	ld de, sBackupPokemonData
 	ld bc, wPokemonDataEnd - wPokemonData
 	call CopyBytes
-	ld de, sBackupPokemonData + (wBestMagikarpLengthFeet - wPokemonData) ; CHS
-	ld b, BANK(sBackupPokemonData)
-	farcall WriteUSMagikarpLength
 	call CloseSRAM
 	ret
 
@@ -765,8 +759,6 @@ LoadPokemonData:
 	ld de, wPokemonData
 	ld bc, wPokemonDataEnd - wPokemonData
 	call CopyBytes
-	ld b, BANK(sPokemonData)
-	farcall ReadUSMagikarpLength ; CHS
 	call CloseSRAM
 	ret
 
@@ -830,8 +822,6 @@ LoadBackupPokemonData:
 	ld de, wPokemonData
 	ld bc, wPokemonDataEnd - wPokemonData
 	call CopyBytes
-	ld b, BANK(sBackupPokemonData)
-	farcall ReadUSMagikarpLength ; CHS
 	call CloseSRAM
 	ret
 

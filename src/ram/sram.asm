@@ -205,7 +205,6 @@ sBackupCheckValue2:: db ; loaded with SAVE_CHECK_VALUE_2, used to check save cor
 
 ; CHS: after what the English game uses in this bank
 sUSSaveLanguage:: ds 2 ; US_SAVE_* and its complement (see engine/overworld/us_object_scripts.asm)
-sUSSaveMagikarpUnit:: ds 2 ; US_MAGIKARP_* (the unit of the Magikarp record in the save, in the backup)
 
 
 SECTION "New Window Stack", SRAM
