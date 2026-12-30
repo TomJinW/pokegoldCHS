@@ -3889,7 +3889,7 @@
     },
     {
         "Sentence": {
-            "text": "text <PLAYER>从培育屋爷爷那\nline 领回了@\ntext_ram wStringBuffer1\ntext ！\n",
+            "text": "text <PLAYER>从培育屋\nline 领回了@\ntext_ram wStringBuffer1\ntext ！\n",
             "note": "",
             "state": "Unmarked",
             "tag": "_GotBackMonText\ncommon_1.asm"
